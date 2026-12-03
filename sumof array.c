@@ -5,7 +5,7 @@ int main() {
     int left, right, found = 0;
 
     printf("Enter array size: ");
-    scanf("%d", &asize);  
+    scanf("%d", &asize);
 
     printf("Enter array elements: ");
     for (i = 0; i < asize; i++) {
